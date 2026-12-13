@@ -1,0 +1,8 @@
+{
+  "name": "CampusConnect College Portal",
+  "description": "Student and Teacher Portal for attendance, credits, exams, seating plans, and results.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
